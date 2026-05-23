@@ -1,8 +1,8 @@
-# AnimalPlus Backend 🐾
+# AnimalPlus Backend 
 
 Marketplace comunitario de mascotas construido con una arquitectura moderna de microservicios.
 
-## 🏛️ Arquitectura
+##  Arquitectura
 El proyecto sigue una arquitectura de microservicios con un patrón de **API Gateway**. Cada servicio interno está diseñado siguiendo los principios de la **Arquitectura Hexagonal Simplificada** (Domain / Application / Infrastructure) para garantizar un código limpio, testeable y agnóstico al framework.
 
 ### Stack Tecnológico
@@ -19,7 +19,7 @@ El proyecto sigue una arquitectura de microservicios con un patrón de **API Gat
 * **`publication-service`** (`:8083`): Lógica del marketplace (publicaciones, filtros).
 * **`media-service`** (`:8084`): Gestión de imágenes y multimedia.
 
-## 🚀 Cómo empezar (Desarrollo Local)
+##  Cómo empezar (Desarrollo Local)
 
 ### 1. Prerrequisitos
 * Java 21 instalado (`java -version`)
@@ -47,7 +47,7 @@ mvn spring-boot:run
 ```
 *(Puedes correr los demás servicios de la misma manera desde tu IDE o terminal según necesites trabajar en ellos).*
 
-## 📜 Reglas Arquitectónicas Inquebrantables
+##  Reglas Arquitectónicas Inquebrantables
 * **Inyección de Dependencias:** Únicamente por constructor. Prohibido usar `@Autowired` en los atributos.
 * **Modelos de Dominio:** Clases Java puras. Está estrictamente prohibido usar anotaciones de Spring (como `@Entity`) o Lombok dentro de la capa `domain/model`.
 * **Commits:** El proyecto exige *Conventional Commits* (`feat:`, `fix:`, `chore:`, `docs:`, etc.).
