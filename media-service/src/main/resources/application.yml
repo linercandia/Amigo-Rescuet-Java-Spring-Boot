@@ -1,0 +1,16 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: media-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/animalplus_media
+    username: animalplus
+    password: animalplus_dev
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect

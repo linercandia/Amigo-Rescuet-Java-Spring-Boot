@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: publication-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/animalplus_publications
+    username: animalplus
+    password: animalplus_dev
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect

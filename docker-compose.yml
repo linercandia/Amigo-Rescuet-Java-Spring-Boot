@@ -1,0 +1,28 @@
+services:
+
+  postgres:
+    image: postgres:17-alpine
+    container_name: animalplus-postgres
+    environment:
+      POSTGRES_USER: animalplus
+      POSTGRES_PASSWORD: animalplus_dev
+      POSTGRES_DB: animalplus_auth
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init-databases.sql:/docker-entrypoint-initdb.d/init-databases.sql
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U animalplus" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - animalplus-net
+
+volumes:
+  postgres_data:
+
+networks:
+  animalplus-net:
+    driver: bridge
